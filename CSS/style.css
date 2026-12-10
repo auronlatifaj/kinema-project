@@ -1,0 +1,56 @@
+:root {
+  --zi: #0a0a0a;
+  --zi-karta: #181818;
+  --kuq: #e50914;
+  --kuq-erret: #b20710;
+  --bardh: #ffffff;
+  --gri: #bbbbbb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--zi);
+  color: var(--bardh);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: var(--zi);
+  border-bottom: 3px solid var(--kuq);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: var(--kuq);
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a:hover {
+  color: var(--kuq);
+}
+
+nav a.active {
+  color: var(--kuq);
+  border-bottom: 2px solid var(--kuq);
+}
