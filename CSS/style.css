@@ -121,3 +121,48 @@ nav a.active {
 #next {
   right: 10px;
 }
+
+.repertori {
+  padding: 30px;
+}
+
+.repertori h2 {
+  margin-bottom: 20px;
+}
+
+.filmat {
+  display: flex;
+  gap: 20px;
+}
+
+.karta {
+  flex: 1;
+  padding: 20px;
+  background-color: var(--zi-karta);
+  border-top: 3px solid var(--kuq);
+  border-radius: 8px;
+}
+
+.karta h3 {
+  margin-bottom: 10px;
+  color: var(--kuq);
+}
+
+.karta p {
+  color: var(--gri);
+}
+
+.info {
+  margin: 0 30px 30px;
+  padding: 20px;
+  background-color: var(--zi-karta);
+  border-left: 4px solid var(--kuq);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--zi);
+  border-top: 3px solid var(--kuq);
+  color: var(--gri);
+}
