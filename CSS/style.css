@@ -54,3 +54,70 @@ nav a.active {
   color: var(--kuq);
   border-bottom: 2px solid var(--kuq);
 }
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--kuq);
+  color: var(--bardh);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--kuq-erret);
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero p {
+  margin: 15px 0 25px;
+  color: var(--gri);
+}
+
+.slider {
+  position: relative;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 40px 60px;
+  background-color: var(--zi-karta);
+  border: 1px solid var(--kuq);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slider button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 10px 14px;
+  background-color: var(--kuq);
+  color: var(--bardh);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.slider button:hover {
+  background-color: var(--kuq-erret);
+}
+
+#prev {
+  left: 10px;
+}
+
+#next {
+  right: 10px;
+}
