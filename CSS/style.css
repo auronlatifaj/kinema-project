@@ -185,3 +185,83 @@ footer {
   border-top: 3px solid var(--kuq);
   color: var(--gri);
 }
+
+.forma {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 40px;
+  background-color: var(--zi-karta);
+  border-top: 3px solid var(--kuq);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.forma h1 {
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+.forma form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.forma label {
+  font-size: 18px;
+}
+
+.forma input[type="text"],
+.forma input[type="email"],
+.forma input[type="password"],
+.forma select {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  background-color: var(--zi);
+  color: var(--bardh);
+  border: 1px solid var(--gri);
+  border-radius: 5px;
+}
+
+.forma input:focus,
+.forma select:focus {
+  outline: none;
+  border-color: var(--kuq);
+}
+
+.zgjedhja {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.zgjedhja input {
+  width: 18px;
+  height: 18px;
+}
+
+.forma .btn {
+  padding: 14px;
+  font-size: 18px;
+}
+
+#shfaq {
+  align-self: flex-start;
+  padding: 6px 12px;
+  font-size: 14px;
+  color: var(--gri);
+  background-color: transparent;
+  border: 1px solid var(--gri);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.forma > p {
+  margin-top: 20px;
+}
+
+.forma a {
+  color: var(--kuq);
+}
