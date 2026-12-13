@@ -265,3 +265,18 @@ footer {
 .forma a {
   color: var(--kuq);
 }
+.forma input[type="date"],
+.forma input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  background-color: var(--zi);
+  color: var(--bardh);
+  border: 1px solid var(--gri);
+  border-radius: 5px;
+}
+
+#mesazhi {
+  margin-top: 20px;
+  color: var(--kuq);
+}
