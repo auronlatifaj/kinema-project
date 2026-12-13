@@ -20,3 +20,43 @@
       </ul>
     </nav>
   </header>
+  <main>
+    <section class="forma">
+      <h1>Rezervo biletat</h1>
+      <form id="forma-rezervimi" action="#" method="post">
+        <label for="filmi">Filmi</label>
+        <select id="filmi" name="filmi" required>
+          <option value="Extraction">Extraction</option>
+          <option value="The Gray Man">The Gray Man</option>
+          <option value="Red Notice">Red Notice</option>
+          <option value="Murder Mystery">Murder Mystery</option>
+          <option value="Don't Look Up">Don't Look Up</option>
+          <option value="The Mitchells vs. the Machines">The Mitchells vs. the Machines</option>
+        </select>
+
+        <label for="data">Data</label>
+        <input type="date" id="data" name="data" required>
+
+        <label for="ora">Ora</label>
+        <select id="ora" name="ora" required>
+          <option value="17:00">17:00</option>
+          <option value="19:00">19:00</option>
+          <option value="21:00">21:00</option>
+        </select>
+
+        <label for="ulese">Numri i uleseve</label>
+        <input type="number" id="ulese" name="ulese" min="1" max="10" value="1" required>
+
+        <button type="submit" class="btn">Rezervo</button>
+      </form>
+      <p id="mesazhi"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 KinoStar. Te gjitha te drejtat e rezervuara.</p>
+  </footer>
+
+  <script src="JavaScript/rezervimi.js"></script>
+</body>
+</html>
